@@ -36,7 +36,7 @@ thesis, a pair project.
 
 Also here: [school-gradebook](https://github.com/kkkaxia/school-gradebook) (Java, Spring Boot),
 [mlops-labs](https://github.com/kkkaxia/mlops-labs) (DVC, MLflow),
-[llm-prompting-labs](https://github.com/kkkaxia/llm-prompting-labs) (small open models),
+[llm-prompting-labs](https://github.com/kkkaxia/llm-prompting-labs) (twelve labs and three apps on small open models),
 [ai-databases-labs](https://github.com/kkkaxia/ai-databases-labs) (pandas, polars, MongoDB, Neo4j),
 [data-mining-labs](https://github.com/kkkaxia/data-mining-labs) (scikit-learn, PostgreSQL),
 [docker-labs](https://github.com/kkkaxia/docker-labs) (Docker, Compose).
